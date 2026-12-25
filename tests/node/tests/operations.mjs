@@ -83,13 +83,13 @@ TestRegister.addApiTests([
             },
             ivLength: 16,
             mode: "OFB",
-            inputType: "Hex",
-            outputType: "Raw",
+            input: "Hex",
+            output: "Raw",
             gcmTag: {
                 option: "Hex",
                 string: ""
             },
-            aad: {
+            additionalAuthenticatedData: {
                 option: "Hex",
                 string: ""
             },
@@ -110,13 +110,13 @@ TestRegister.addApiTests([
             },
             ivLength: 16,
             mode: "OFB",
-            inputType: "Hex",
-            outputType: "Raw",
+            input: "Hex",
+            output: "Raw",
             gcmTag: {
                 option: "Hex",
                 string: ""
             },
-            aad: {
+            additionalAuthenticatedData: {
                 option: "Hex",
                 string: ""
             },
