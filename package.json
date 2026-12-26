@@ -110,7 +110,7 @@
     "bootstrap-material-design": "^4.1.3",
     "browserify-zlib": "npm:@unabandoned/browserify-zlib@^2.0.3",
     "bson": "^7.3.4",
-    "buffer": "npm:@unabandoned/buffer@^6.0.7",
+    "buffer": "npm:@unabandoned/buffer@^6.0.9",
     "cbor2": "2.4.2",
     "chi-squared": "npm:@unabandoned/chi-squared@^1.2.0",
     "codepage": "^1.15.0",
@@ -225,6 +225,14 @@
     },
     "html-webpack-plugin": {
       "css-select": "^7.0.0"
-    }
+    },
+    "buffer": "npm:@unabandoned/buffer@^6.0.9",
+    "color-convert": "npm:@unabandoned/color-convert@^3.3.0",
+    "randexp": "npm:@unabandoned/randexp@^0.5.12",
+    "readable-stream": "npm:@unabandoned/readable-stream@^4.9.0",
+    "ret": "npm:@unabandoned/ret@^0.5.7",
+    "send": "npm:@unabandoned/send@^2.1.0",
+    "serve-static": "npm:@unabandoned/serve-static@^4.0.0",
+    "string_decoder": "npm:@unabandoned/string_decoder@^1.4.4"
   }
 }
