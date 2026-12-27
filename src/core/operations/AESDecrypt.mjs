@@ -175,6 +175,11 @@ The following algorithms will be used based on the size of the key:
             iv = Utils.convertToByteString(args[1].string, args[1].option);
         }
 
+        // GCM is not defined for an empty IV, and node-forge refuses one
+        if (mode === "GCM" && iv.length === 0) {
+            throw new OperationError("Invalid IV: GCM mode needs an IV of at least 1 byte.");
+        }
+
         const decipher = forge.cipher.createDecipher("AES-" + mode, key);
 
         /* Allow for a "no padding" mode */

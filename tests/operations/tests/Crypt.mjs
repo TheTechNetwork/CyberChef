@@ -200,11 +200,9 @@ The following algorithms will be used based on the size of the key:
         ],
     },
     {
-        name: "AES Encrypt: AES-128-GCM, ASCII",
+        name: "AES Encrypt: AES-128-GCM, no IV",
         input: "The quick brown fox jumps over the lazy dog.",
-        expectedOutput: `d0bcace0fa3a214b0ac3cbb4ac2caaf97b965f172f66d2a4ec6304a15a4072f1b28a6f9b80473f86bfa47b2c
-
-Tag: 16a3e732a605cc9ca29108f742ca0743`,
+        expectedOutput: "Invalid IV: GCM mode needs an IV of at least 1 byte.",
         recipeConfig: [
             {
                 "op": "AES Encrypt",
@@ -988,9 +986,9 @@ The following algorithms will be used based on the size of the key:
         ],
     },
     {
-        name: "AES Decrypt: AES-128-GCM, ASCII",
+        name: "AES Decrypt: AES-128-GCM, no IV",
         input: "d0bcace0fa3a214b0ac3cbb4ac2caaf97b965f172f66d2a4ec6304a15a4072f1b28a6f9b80473f86bfa47b2c",
-        expectedOutput: "The quick brown fox jumps over the lazy dog.",
+        expectedOutput: "Invalid IV: GCM mode needs an IV of at least 1 byte.",
         recipeConfig: [
             {
                 "op": "AES Decrypt",
