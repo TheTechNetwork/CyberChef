@@ -233,6 +233,9 @@
     "ret": "npm:@unabandoned/ret@^0.5.7",
     "send": "npm:@unabandoned/send@^2.1.0",
     "serve-static": "npm:@unabandoned/serve-static@^4.0.0",
-    "string_decoder": "npm:@unabandoned/string_decoder@^1.4.4"
+    "string_decoder": "npm:@unabandoned/string_decoder@^1.4.4",
+    "debug": "npm:@unabandoned/debug@^5.0.0",
+    "http-errors": "npm:@unabandoned/http-errors@^3.0.0",
+    "mime-types": "npm:@unabandoned/mime-types@^4.0.0"
   }
 }
