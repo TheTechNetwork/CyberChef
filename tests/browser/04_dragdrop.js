@@ -71,7 +71,9 @@ function searchFor(browser, opName) {
 module.exports = {
     before: browser => {
         browser
-            .resizeWindow(1280, 800)
+            // Tall enough for the last entry of the favourites editor to be on screen: Chrome refuses
+            // to move the pointer outside the viewport, and its own toolbars take about 200px.
+            .resizeWindow(1280, 1000)
             .url(browser.launchUrl)
             .waitForElementNotPresent("#preloader", 10000);
 
