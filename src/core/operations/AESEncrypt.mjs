@@ -128,6 +128,11 @@ The following algorithms will be used based on the size of the key:
   32 bytes = AES-256`);
         }
 
+        // GCM is not defined for an empty IV, and node-forge refuses one
+        if (mode === "GCM" && iv.length === 0) {
+            throw new OperationError("Invalid IV: GCM mode needs an IV of at least 1 byte.");
+        }
+
         input = Utils.convertToByteString(input, inputType);
 
         // Handle NoPadding modes
