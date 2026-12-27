@@ -85,14 +85,20 @@
       "groupSlug": "unabandoned"
     },
     {
-      "description": "CyberChef's UI is built on Bootstrap 4 + Bootstrap Material Design, which needs jQuery 3 and Popper 1. Upstream's Bootstrap 5 migration (gchq/CyberChef#2847) was closed unmerged as far from ready; take these majors when upstream moves.",
+      "description": "CyberChef's UI is built on Bootstrap 4 + Bootstrap Material Design, which needs jQuery 3. Upstream's Bootstrap 5 migration (gchq/CyberChef#2847) was closed unmerged as far from ready; take these majors when upstream moves.",
       "matchPackageNames": [
         "bootstrap",
-        "jquery",
-        "popper.js"
+        "jquery"
       ],
       "matchUpdateTypes": [
         "major"
+      ],
+      "enabled": false
+    },
+    {
+      "description": "popper.js is finished rather than neglected: 1.16.1 is the last release of the v1 line, it has no dependencies that could go out of date, and Bootstrap 4 needs v1. npm marks it deprecated only because the project carried on as @popperjs/core and then @floating-ui/dom, which Bootstrap 4 can't use. No update can ever arrive here, so Renovate skips it and leaves it out of the deprecation list. @unabandoned/popper.js was the same code byte for byte and has been retired; don't switch back to it. Remove this package together with Bootstrap 4.",
+      "matchPackageNames": [
+        "popper.js"
       ],
       "enabled": false
     }
